@@ -29,18 +29,6 @@ h2{
 
 }
 
-h3{
-	text-align: center;
-	font-family:var(--font-title);
-	font-weight:500;
-	font-size: var(--font-md);
-	color: var(--color-point);
-	border: solid;
-	border-radius: 100%;
-	margin-block: var(--space-lg);
-	margin-inline-start: var(--space-sm);
-	padding-block: var(--space-lg);
-}
 
 p{
 	margin-block: var(--space-lg);
@@ -49,29 +37,36 @@ p{
 }
 
 ol{
-	display: grid;
 	grid-template-columns: repeat(3, minmax(0,1fr));   /* same 3 width oval with inline size 고정 */
 	gap: 0.5rem;
-
+	margin-inline: var(--space-sm);
+	margin-block-start: 0; /* over common css */
+	align-items: start;
 }
 
 li{
-	margin: 0;
-
-	>a{
 	display: grid;
 	place-items: center;
-	aspect-ratio: 2/1;
-	padding-inline: 0.1rem;
-	font-family: var(--font-title);
-	font-weight: 500;
-	font-size: 0.8rem;
-	text-align: center;
-
-
+	aspect-ratio: 5/3;
+	margin: 0;
+	padding-block: 0;
+	padding-inline: var(--space-sm);
 
 	@media (width >= 800px) {
-			aspect-ratio: 3/1;
+		aspect-ratio: 3/1;
+		padding-inline: var(--space-md);
+	}
+
+	>a{
+	padding-inline: 0;
+	font-family: var(--font-title);
+	font-weight: 500;
+	font-size: 0.7rem;
+	text-align: center;
+	text-decoration: none;
+	overflow-wrap: anywhere;
+
+	@media (width >= 800px) {
 			font-size: var(--font-sm);
 			font-weight: 600;
 		}
@@ -91,27 +86,37 @@ li{
 
 	>h3{
 		display: grid;
-		aspect-ratio: 2/1;
-		padding-inline: 15%;
+		place-items: center;
+		inline-size: calc(var(--font-sm)*18);
+		aspect-ratio: 3/2;
+		padding-block: 0;
+		padding-inline: var(--space-sm);
 		border: solid var(--color-point);
 		border-radius: 50%;
 		text-align: center;
+		font-family: var(--font-title);
+		color: var(--color-point);
 		font-size: var(--font-sm);
 		overflow-wrap: anywhere;
-		max-inline-size: 18rem;
+		max-inline-size: 100%;
 		margin-inline: auto;
 		margin-block: 0;
 
 
 	@media (width >= 800px) {
+		position: sticky;
+		inset-block-start: var(--space-md);
+		align-self: start;
+
 		grid-column: 1; /* In the first row*/
 		grid-row: 1;
+		margin-inline: 0; /* putting in the left */
 		}
 	}
 
 	>p{
 		@media (width >= 800px) {
-		grid-column: 2;/* In the second row*/
+		grid-column: 2; /* In the second row*/
 		margin-block: 0;
 		}
 	}
@@ -143,6 +148,10 @@ li{
 
 #back-home{
 	padding-block: var(--space-md);
+}
+
+.em{
+	font-style: italic;
 }
 
 /* #back-to-top{
