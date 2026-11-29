@@ -99,17 +99,17 @@ li{
 
 		&:nth-child(1):hover{
 		background-color: rgb(249, 230, 167);
-		color: black;
+		color: var(--color-bg);
 		}
 
 		&:nth-child(2):hover{
 		background-color: #5b8ec9;
-		color: black;
+		color: var(--color-bg);
 		}
 
 		&:nth-child(3):hover{
 		background-color: #0f9831;
-		color: black;
+		color: var(--color-bg);
 		}
 
 }

@@ -96,6 +96,30 @@ em{
 	font-style: italic;
 }
 
+footer{
+	display: grid;
+	justify-content: center;
+	align-items: center;
+	margin-block: var(--space-lg);
+
+		>#back-to-top{
+		display: grid;
+		align-items: center;
+		padding-block: var(--space-sm);
+		padding-inline: var(--space-lg);
+		border: solid;
+		border-radius: 50%;
+		font-family: var(--font-title);
+		font-size: var(--font-sm);
+
+		&:hover{
+		background-color: var(--color-point);
+		color: var(--color-bg);
+		}
+
+		}
+}
+
 .entry {
 	display: grid;
 	gap: var(--space-sm);
@@ -211,8 +235,4 @@ em{
 
 #back-home{
 	padding-block: var(--space-md);
-}
-
-#back-to-top{
-	text-align: center;
 }
