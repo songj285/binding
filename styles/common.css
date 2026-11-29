@@ -3,7 +3,7 @@
 	--base-type: 1rem;
 
 	--font-body:'Geist', 'Manrope', sans-serif;
-	--font-title: 'Space Grotesk', 'Syne', sans-serif;
+	--font-title: 'Michroma','Helvetica', sans-serif;
 
 	--font-sm: 1rem;
 	--font-md: calc(var(--font-sm)*2);
@@ -39,7 +39,8 @@ body{
 
 h1{
 	font-weight: 600;
-	font-family: 'Helvetica', serif;
+	font-family: var(--font-title);
+	font-weight: 900;
 	text-align: center;
 	justify-content: center;
 	font-size: var(--space-lg);
@@ -79,20 +80,38 @@ li{
 	padding-inline: var(--space-md);
 	text-align: center;
 
-	&:nth-child(1):hover{
+	&:nth-child(1)>a{
+		font-family: 'Oswald';
+		font-weight: 800;
+		font-size: var(--font-sm);
+	}
+
+	&:nth-child(2)>a{
+		font-family: 'Space Grotesk';
+		font-weight: 800;
+		font-size: var(--font-sm);
+	}
+
+	&:nth-child(3)>a{
+		font-family: 'Oswald';
+		font-weight: 800;
+		font-size: var(--font-sm);
+	}
+
+		&:nth-child(1):hover{
 		background-color: rgb(249, 230, 167);
 		color: black;
-	}
+		}
 
-	&:nth-child(2):hover{
+		&:nth-child(2):hover{
 		background-color: #5b8ec9;
 		color: black;
-	}
+		}
 
-	&:nth-child(3):hover{
+		&:nth-child(3):hover{
 		background-color: #0f9831;
 		color: black;
-	}
+		}
 
 }
 
@@ -117,6 +136,7 @@ figure {
 	}
 }
 
+
 .landingpage{
 	display: grid;
 	gap: var(--space-md);
@@ -130,7 +150,7 @@ figure {
 
 .explanation{
 	font-size: 0.8rem;
-	font-family: var(--font-title);
+	font-family: var(--font-body);
 	text-align: center;
 	margin: var(--space-sm);
 	line-height: 1.5rem;
