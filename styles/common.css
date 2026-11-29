@@ -79,7 +79,20 @@ li{
 	padding-inline: var(--space-md);
 	text-align: center;
 
-		&:nth-child(2){background-color:aquamarine}
+	&:nth-child(1):hover{
+		background-color: rgb(249, 230, 167);
+		color: black;
+	}
+
+	&:nth-child(2):hover{
+		background-color: #5b8ec9;
+		color: black;
+	}
+
+	&:nth-child(3):hover{
+		background-color: #0f9831;
+		color: black;
+	}
 
 }
 
@@ -103,11 +116,6 @@ figure {
 			}
 	}
 }
-
-/*svg{
-	justify-content: center;
-	color: white;
-}*/
 
 .landingpage{
 	display: grid;

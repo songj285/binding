@@ -1,74 +1,180 @@
 :root{
 
-	--color-point: rgb(249, 230, 167);
+	--color-point: #5b8ec9;
 
 }
 
 body{
 	font-family:var(--font-body);
 	color: var(--color-font);
-	max-inline-size: 50rem;
-	margin: auto; /*makes it to center*/
-	padding-inline: var(--space-sm);
-
-		@media (width >= 800px) {
-			max-inline-size: 60rem;
-		}
-
-		@media (width >= 1280px) {
-			max-inline-size: 70rem;
-		}
+	font-size: 1.1rem;
 }
 
 h2{
 	text-align: center;
 	font-family:var(--font-title);
 	font-weight:600;
-	font-size: calc(var(--font-sm)*5);
-	color: var(--color-point);
-	border: solid;
-	border-radius: 100%;
+	font-size: var(--font-lg);
 	margin-block: var(--space-lg);
 	margin-inline-start: var(--space-sm);
 	padding-block: var(--space-lg);
-}
-
-p{
-	margin-block: var(--space-lg);
-	margin-inline: var(--space-sm);
-	line-height: 1.8rem;
-	font-size: 1.2rem;
 
 	@media (width >= 800px) {
-		font-size: 1.3rem;
-		line-height: var(--space-lg);
+			font-size: calc(var(--font-sm)*5);
+
 		}
 
 }
 
 
+p{
+	margin-block: var(--space-lg);
+	margin-inline: var(--space-sm);
+	line-height: var(--space-md);
+}
+
 ol{
-	display: grid;
-	grid-template-columns: repeat(3, 1fr);   /* same 3 width oval */
-	gap: 1rem;
+	grid-template-columns: repeat(3, minmax(0,1fr));   /* same 3 width oval with inline size 고정 */
+	gap: 0.5rem;
+	margin-inline: var(--space-sm);
+	margin-block-start: 0; /* over common css */
+	align-items: start;
 }
 
 li{
-	margin: var(--space-sm);
+	display: grid;
+	place-items: center;
+	aspect-ratio: 5/3;
+	margin: 0;
+	padding-block: 0;
+	padding-inline: var(--space-sm);
+
+	@media (width >= 800px) {
+		aspect-ratio: 3/1;
+		padding-inline: var(--space-md);
+	}
+
+	>a{
+	padding-inline: 0;
 	font-family: var(--font-title);
 	font-weight: 500;
-	font-size: 0.8rem;
+	font-size: 0.7rem;
+	text-align: center;
+	text-decoration: none;
+	overflow-wrap: anywhere;
 
 	@media (width >= 800px) {
 			font-size: var(--font-sm);
 			font-weight: 600;
 		}
-
+	}
 }
 
 em{
 	font-weight: 600;
 	color: var(--color-point);
+	font-style: italic;
+}
+
+.entry {
+	display: grid;
+	gap: var(--space-sm);
+	margin-block: var(--space-lg);
+
+	@media (width >= 800px) {
+		grid-template-columns: 1fr 2fr; /* left right */
+		column-gap: var(--space-lg); /* space inside the oval */
+		gap: var(--space-md);
+	}
+
+	>h3{
+		display: grid;
+		place-items: center;
+		inline-size: calc(var(--font-sm)*18);
+		aspect-ratio: 3/2;
+		padding-block: 0;
+		padding-inline: var(--space-sm);
+		border: solid var(--color-point);
+		border-radius: 50%;
+		text-align: center;
+		font-family: var(--font-title);
+		color: var(--color-point);
+		font-size: var(--font-sm);
+		overflow-wrap: anywhere;
+		max-inline-size: 100%;
+		margin-inline: auto;
+		margin-block: 0;
+
+
+	@media (width >= 800px) {
+		position: sticky;
+		inset-block-start: var(--space-md);
+		inset-inline-start: var(--space-md);
+
+		grid-column: 1; /* In the first row*/
+		grid-row: 1;
+		margin-inline: 0; /* putting in the left */
+		}
+	}
+
+	>p{
+		@media (width >= 800px) {
+		grid-column: 2; /* In the second row*/
+		margin-block: 0;
+		}
+	}
+
+}
+
+.active{
+	color: var(--color-point);
+}
+
+.number{
+	color: var(--color-point);
+	font-size: var(--font-lg);
+	text-align: center;
+	font-weight: 600;
+	font-family: var(--font-title);
+}
+
+.time, .author{
+	text-align: center;
+	font-size: var(--font-sm);
+}
+
+.epigraph{
+	margin-block: var(--space-lg);
+
+	>p{
+		margin-block: 0;
+		font-family: var(--font-title);
+		font-size: var(--font-sm);
+		color: var(--color-point);
+		text-align: start;
+
+		&:nth-child(2){margin-inline-start: calc(var(--font-sm)*4);}
+		&:nth-child(3){margin-inline-start: calc(var(--font-sm)*9);}
+		&:nth-child(4){margin-inline-start: calc(var(--font-sm)*11);}
+
+		@media (width >= 800px) {
+			font-size: var(--font-md);
+
+			&:nth-child(2){margin-inline-start: calc(var(--font-sm)*10);}
+			&:nth-child(3){margin-inline-start: calc(var(--font-sm)*20);}
+			&:nth-child(4){margin-inline-start: calc(var(--font-sm)*30);}
+		}
+
+	}
+
+	>cite{
+		display: block;
+		margin-block-start: var(--space-sm);
+		text-align: end;
+		font-family: var(--font-body);
+		font-size: var(--font-sm);
+	}
+
 }
 
 .important{
@@ -109,10 +215,4 @@ em{
 
 .time{
 	text-align: center;
-}
-
-.epigraph{
-	background-color: var(--color-point);
-	padding: var(--space-md);
-	color: var(--color-bg);
 }

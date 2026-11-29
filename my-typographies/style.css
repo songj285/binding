@@ -1,6 +1,6 @@
 :root{
 
-	--color-point: rgb(158, 110, 20);
+	--color-point: rgb(249, 230, 167);
 
 }
 
@@ -70,6 +70,12 @@ li{
 	}
 }
 
+em{
+	font-weight: 600;
+	color: var(--color-point);
+	font-style: italic;
+}
+
 .entry {
 	display: grid;
 	gap: var(--space-sm);
@@ -103,7 +109,7 @@ li{
 	@media (width >= 800px) {
 		position: sticky;
 		inset-block-start: var(--space-md);
-		align-self: start;
+		inset-inline-start: var(--space-md);
 
 		grid-column: 1; /* In the first row*/
 		grid-row: 1;
