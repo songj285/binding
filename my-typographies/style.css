@@ -50,26 +50,38 @@ p{
 
 ol{
 	display: grid;
-	grid-template-columns: repeat(3, 1fr);   /* same 3 width oval */
-	gap: 1rem;
+	grid-template-columns: repeat(3, minmax(0,1fr));   /* same 3 width oval with inline size 고정 */
+	gap: 0.5rem;
+
 }
 
 li{
-	margin: var(--space-sm);
+	margin: 0;
+
+	>a{
+	display: grid;
+	place-items: center;
+	aspect-ratio: 2/1;
+	padding-inline: 0.1rem;
 	font-family: var(--font-title);
 	font-weight: 500;
 	font-size: 0.8rem;
+	text-align: center;
+
+
 
 	@media (width >= 800px) {
+			aspect-ratio: 3/1;
 			font-size: var(--font-sm);
 			font-weight: 600;
 		}
-
+	}
 }
 
 .entry {
 	display: grid;
 	gap: var(--space-sm);
+	margin-block: var(--space-lg);
 
 	@media (width >= 800px) {
 		grid-template-columns: 1fr 2fr; /* left right */

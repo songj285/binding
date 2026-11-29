@@ -42,32 +42,6 @@ h1{
 	font-family: 'Helvetica', serif;
 	text-align: center;
 	justify-content: center;
-	font-size: calc(var(--base-type)*3);
-	padding-block: var(--space-lg);
-	position: relative;
-
-	@media (width >= 800px) {
-		font-size: calc(var(--base-type)*5);
-	}
-
-}
-
-main{
-	display: grid;
-	gap: var(--space-md);
-
-	@media (width >= 800px) {
-		min-block-size: 100vh;
-		grid-template-columns: 1fr 1fr;
-		align-items: center;
-	}
-}
-
-h1{
-	font-weight: 600;
-	font-family: 'Helvetica', serif;
-	text-align: center;
-	justify-content: center;
 	font-size: var(--space-lg);
 	padding-block: var(--space-lg);
 	position: relative;
@@ -104,6 +78,9 @@ li{
 	padding-block: var(--space-sm);
 	padding-inline: var(--space-md);
 	text-align: center;
+
+		>:nth-child(2){background-color: beige;}
+
 }
 
 figure {
@@ -131,6 +108,17 @@ figure {
 	justify-content: center;
 	color: white;
 }*/
+
+.landingpage{
+	display: grid;
+	gap: var(--space-md);
+
+	@media (width >= 800px) {
+		min-block-size: 100vh;
+		grid-template-columns: 1fr 1fr;
+		align-items: center;
+	}
+}
 
 .explanation{
 	font-size: 0.8rem;
