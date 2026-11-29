@@ -21,11 +21,29 @@ h2{
 
 	@media (width >= 800px) {
 			font-size: calc(var(--font-sm)*5);
-
 		}
 
 }
 
+header{
+	display: grid;
+	place-items: center;
+
+	>img{
+		max-inline-size: 50%;
+		opacity: 70%;
+	}
+
+	>hgroup{
+		position: relative; /* comes to front*/
+		text-align: center;
+	}
+
+	>img,hgroup{
+		grid-area: 1/1; /* make both image and h2 overlap in the same place */
+	}
+
+}
 
 p{
 	margin-block: var(--space-lg);

@@ -26,6 +26,25 @@ h2{
 
 }
 
+header{
+	display: grid;
+	place-items: center;
+
+	>img{
+		max-inline-size: 50%;
+		opacity: 70%;
+	}
+
+	>hgroup{
+		position: relative; /* comes to front*/
+		text-align: center;
+	}
+
+	>img,hgroup{
+		grid-area: 1/1; /* make both image and h2 overlap in the same place */
+	}
+
+}
 
 p{
 	margin-block: var(--space-lg);
