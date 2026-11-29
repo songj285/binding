@@ -79,7 +79,7 @@ li{
 	padding-inline: var(--space-md);
 	text-align: center;
 
-		>:nth-child(2){background-color: beige;}
+		&:nth-child(2){background-color:aquamarine}
 
 }
 
