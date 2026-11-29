@@ -10,3 +10,5 @@ Demo/template for our [third projects](https://typography-interaction-2627.githu
 > **Students will now create a “book,” assembling a collection of texts from their previous work into a cohesive whole—responding via their curation/selections, in writing, and with their design itself.**
 >
 > The goal of this project is to apply the skills you have now developed across *multiple* web pages—creating your first *website*. This “book” will include a homepage (its cover), navigation (table of contents), individual pages for each text (chapters), and your introduction (a colophon). It will house your texts and allow a reader to move between them all. The final website will be responsive for screen ~~and print~~ layouts across all its pages.
+
+My Binding project's biggest concept is that typography is not only text or code, but everything in the wrold. It can be living extensions of the human body, architectural space, and cultural dialogue, which we can all see in the whole world. I decided to use the globe image to represent that, and 

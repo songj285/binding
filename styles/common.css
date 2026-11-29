@@ -40,10 +40,9 @@ body{
 h1{
 	font-weight: 600;
 	font-family: var(--font-title);
-	font-weight: 900;
 	text-align: center;
 	justify-content: center;
-	font-size: var(--space-lg);
+	font-size: var(--space-md);
 	padding-block: var(--space-lg);
 	position: relative;
 
