@@ -161,3 +161,10 @@ figure {
 	}
 
 }
+
+.sky{
+	position: fixed;
+	inset: 0;
+	inline-size: 100%; /* whole */
+	block-size: 100%; /* whole */
+}
