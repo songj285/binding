@@ -112,6 +112,8 @@ footer{
 		border-radius: 50%;
 		font-family: var(--font-title);
 		font-size: var(--font-sm);
+		position: relative; /* it makes it on the very top so it makes the button work!! */
+
 
 		&:hover{
 		background-color: var(--color-point);
@@ -260,4 +262,24 @@ footer{
 
 .time{
 	text-align: center;
+}
+
+.sky{
+	position: fixed;
+	inset: 0;
+	inline-size: 100%; /* whole */
+	block-size: 100%; /* whole */
+}
+
+#back-home{
+	display: block;
+	margin-block: var(--space-sm);
+	margin-inline-start: var(--space-sm);
+	position: relative; /* it makes it on the very top so it makes the button work!! */
+
+
+	@media (width >= 800px) {
+		margin-block: var(--space-md);
+	}
+
 }
