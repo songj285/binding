@@ -234,5 +234,12 @@ footer{
 }
 
 #back-home{
-	padding-block: var(--space-md);
+	display: block;
+	margin-block: var(--space-sm);
+	margin-inline-start: var(--space-sm);
+
+	@media (width >= 800px) {
+		margin-block: var(--space-md);
+	}
+
 }
