@@ -35,6 +35,15 @@ header{
 	>img{
 		max-inline-size: 50%;
 		opacity: 70%;
+		margin-block-start: 0.9rem;
+
+			@media (width >= 800px) {
+				margin-block-start: var(--space-sm);
+			}
+
+			@media (width >= 1280px) {
+				margin-block-start: var(--space-md);
+			}
 	}
 
 	>hgroup{

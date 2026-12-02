@@ -33,6 +33,15 @@ header{
 	>img{
 		max-inline-size: 50%;
 		opacity: 70%;
+		margin-block-start: 0.9rem;
+
+			@media (width >= 800px) {
+				margin-block-start: var(--space-sm);
+			}
+
+			@media (width >= 1280px) {
+				margin-block-start: var(--space-md);
+			}
 	}
 
 	>hgroup{
@@ -91,8 +100,12 @@ li{
 
 em{
 	font-weight: 600;
-	color: var(--color-point);
 	font-style: italic;
+}
+
+strong{
+	font-weight: 600;
+	color: var(--color-point);
 }
 
 footer{
@@ -198,16 +211,24 @@ footer{
 		color: var(--color-point);
 		text-align: start;
 
-		&:nth-child(2){margin-inline-start: calc(var(--font-sm)*4);}
-		&:nth-child(3){margin-inline-start: calc(var(--font-sm)*9);}
-		&:nth-child(4){margin-inline-start: calc(var(--font-sm)*11);}
+		&:nth-child(2){margin-inline-start: calc(var(--font-sm)*5);}
+		&:nth-child(3){margin-inline-start: calc(var(--font-sm)*12);}
+		&:nth-child(4){margin-inline-start: calc(var(--font-sm)*15);}
 
 		@media (width >= 800px) {
 			font-size: var(--font-md);
 
-			&:nth-child(2){margin-inline-start: calc(var(--font-sm)*10);}
+			&:nth-child(2){margin-inline-start: calc(var(--font-sm)*8);}
 			&:nth-child(3){margin-inline-start: calc(var(--font-sm)*20);}
-			&:nth-child(4){margin-inline-start: calc(var(--font-sm)*30);}
+			&:nth-child(4){margin-inline-start: calc(var(--font-sm)*28);}
+		}
+
+		@media (width >= 1280px) {
+			font-size: var(--font-md);
+
+			&:nth-child(2){margin-inline-start: calc(var(--font-sm)*16);}
+			&:nth-child(3){margin-inline-start: calc(var(--font-sm)*34);}
+			&:nth-child(4){margin-inline-start: calc(var(--font-sm)*46);}
 		}
 
 	}
@@ -215,7 +236,7 @@ footer{
 	>cite{
 		display: block;
 		margin-block-start: var(--space-sm);
-		text-align: end;
+		text-align: center;
 		font-family: var(--font-body);
 		font-size: var(--font-sm);
 	}

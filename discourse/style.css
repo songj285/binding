@@ -35,6 +35,16 @@ header{
 	>img{
 		max-inline-size: 50%;
 		opacity: 70%;
+		margin-block-start: 0.9rem;
+
+			@media (width >= 800px) {
+				margin-block-start: var(--space-sm);
+			}
+
+			@media (width >= 1280px) {
+				margin-block-start: var(--space-md);
+			}
+
 	}
 
 	>hgroup{
@@ -55,7 +65,7 @@ p{
 }
 
 ol{
-	grid-template-columns: repeat(3, minmax(0,1fr));   /* same 3 width oval with inline size 고정 */
+	grid-template-columns: repeat(3, minmax(0,1fr));   /* same 3 width oval with inline size fixed */
 	gap: 0.5rem;
 	margin-inline: var(--space-sm);
 	margin-block-start: 0; /* over common css */
@@ -75,11 +85,11 @@ li{
 		padding-inline: var(--space-md);
 	}
 
-	>a{
+	>a{ /* text */
 	padding-inline: 0;
 	font-family: var(--font-title);
-	font-weight: 500;
-	font-size: 0.6rem;
+	font-weight: 600;
+	font-size: 0.5rem;
 	text-align: center;
 	text-decoration: none;
 	overflow-wrap: anywhere;
@@ -89,6 +99,16 @@ li{
 			font-weight: 600;
 		}
 	}
+}
+
+em{
+	font-weight: 600;
+	font-style: italic;
+}
+
+strong{
+	font-weight: 600;
+	background-color: var(--color-point);
 }
 
 footer{
