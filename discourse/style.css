@@ -206,34 +206,59 @@ footer{
 
 .epigraph{
 	margin-block: var(--space-lg);
+	margin-block: 30vh;
 
-	>p{
-		margin-block: 0;
-		font-family: var(--font-title);
-		font-size: var(--font-sm);
-		color: var(--color-point);
+
+	@media (width >= 800px) {
 		text-align: start;
-
-		&:nth-child(2){margin-inline-start: calc(var(--font-sm)*4);}
-		&:nth-child(3){margin-inline-start: calc(var(--font-sm)*9);}
-		&:nth-child(4){margin-inline-start: calc(var(--font-sm)*11);}
-
-		@media (width >= 800px) {
-			font-size: var(--font-md);
-
-			&:nth-child(2){margin-inline-start: calc(var(--font-sm)*10);}
-			&:nth-child(3){margin-inline-start: calc(var(--font-sm)*20);}
-			&:nth-child(4){margin-inline-start: calc(var(--font-sm)*30);}
-		}
-
 	}
 
-	>cite{
-		display: block;
-		margin-block-start: var(--space-sm);
-		text-align: end;
-		font-family: var(--font-body);
-		font-size: var(--font-sm);
+
+	>p{
+		font-family: var(--font-title);
+		font-size: 1.5rem;
+		color: var(--color-point);
+		line-height: 150%;
+		text-align: center;
+
+		&:nth-child(2){
+			border: solid;
+			border-radius: 50%;
+		}
+
+		&:nth-child(3){
+			border: solid;
+			border-radius: 50%;
+		}
+
+		&:nth-child(4){
+			border: solid;
+			border-radius: 50%;
+		}
+
+		&:nth-child(5){
+			border: solid;
+			border-radius: 50%;
+		}
+
+		&:nth-child(6){
+			border: solid;
+			border-radius: 50%;
+		}
+
+		&:nth-child(7){ /* question mark */
+			font-size: var(--font-lg);
+		}
+
+			@media (width >= 800px) {
+				font-size: var(--font-md);
+
+					&:nth-child(7){ /* question mark */
+					font-size: calc(var(--font-sm)*4);
+					}
+
+			}
+
 	}
 
 }
