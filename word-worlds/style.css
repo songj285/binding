@@ -17,9 +17,8 @@ h2{
 	font-family:var(--font-title);
 	font-weight:600;
 	font-size: var(--font-lg);
-	margin-block: var(--space-lg);
+	margin-block-start: calc(var(--space-sm)*5);
 	margin-inline-start: var(--space-sm);
-	padding-block: var(--space-lg);
 
 	@media (width >= 800px) {
 			font-size: calc(var(--font-sm)*5);
@@ -194,9 +193,10 @@ footer{
 	font-family: var(--font-title);
 }
 
-.time, .author{
+.time{
 	text-align: center;
-	font-size: var(--font-sm);
+	font-size: 0.9rem;
+	font-style: italic;
 }
 
 .epigraph{
