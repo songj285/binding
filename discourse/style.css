@@ -223,26 +223,31 @@ footer{
 
 		&:nth-child(2){
 			border: solid;
+			padding-block: var(--space-sm);
 			border-radius: 50%;
 		}
 
 		&:nth-child(3){
 			border: solid;
+			padding-block: var(--space-sm);
 			border-radius: 50%;
 		}
 
 		&:nth-child(4){
 			border: solid;
+			padding-block: var(--space-sm);
 			border-radius: 50%;
 		}
 
 		&:nth-child(5){
 			border: solid;
+			padding-block: var(--space-sm);
 			border-radius: 50%;
 		}
 
 		&:nth-child(6){
 			border: solid;
+			padding-block: var(--space-sm);
 			border-radius: 50%;
 		}
 
