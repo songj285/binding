@@ -9,7 +9,7 @@
 body{
 	font-family:var(--font-body);
 	color: var(--color-font);
-	font-size: 1.1rem;
+	font-size: var(--font-sm);
 }
 
 h2{
