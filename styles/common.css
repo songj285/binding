@@ -147,7 +147,7 @@ figure {
 }
 
 
-.landingpage{
+.landingpage{ /* main grid*/
 	display: grid;
 	gap: var(--space-md);
 
@@ -175,7 +175,7 @@ figure {
 
 .sky{
 	position: fixed;
-	inset: 0;
+	inset: 0; /* makes all set 0 */
 	inline-size: 100%; /* whole */
 	block-size: 100%; /* whole */
 }
