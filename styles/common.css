@@ -74,10 +74,16 @@ li{
 	border: solid;
 	border-radius: 50%;
 	border-color: var(--color-font);
-	opacity: 80%;
+	opacity: 80%; /* too white is bad...? */
 	padding-block: var(--space-sm);
 	padding-inline: var(--space-md);
 	text-align: center;
+
+		@media (width >= 800px) {
+			display: grid;
+			align-items: center;
+			aspect-ratio: 3/1; /* width lenth */
+		}
 
 	&:nth-child(1)>a{
 		font-family: 'Oswald';
@@ -158,12 +164,12 @@ figure {
 	}
 }
 
-.explanation{
+.explanation{ /* text */
 	font-size: 0.8rem;
 	font-family: var(--font-body);
 	text-align: center;
 	margin: var(--space-md);
-	line-height: 1.5rem;
+	line-height: 150%;
 	position: relative;
 
 	@media (width >= 800px) {
