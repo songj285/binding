@@ -167,14 +167,14 @@ footer{
 	}
 
 	>.en{
-		border-block-end: solid;
+		border-block-end: dashed;
 		padding-block-end: calc(var(--space-sm)*5); /* mobile do not make grid horizontally */
 
 			@media (width >= 800px) {
 				border-block-end: 0;
 				padding-block-end: 0;
 
-				border-inline-end: solid;
+				border-inline-end: 0.1rem dashed;
 				padding-inline-end: var(--space-lg);
 			}
 
