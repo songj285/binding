@@ -23,13 +23,12 @@ h2{
 
 	@media (width >= 800px) {
 			font-size: calc(var(--font-sm)*3);
-
 		}
 
 }
 
 header{
-	display: grid;
+	display: grid; /* vertical */
 	place-items: center;
 
 	>img{
@@ -75,7 +74,6 @@ ol{
 	gap: 0.5rem;
 	margin-inline: var(--space-sm);
 	margin-block-start: 0; /* over common css */
-	align-items: start;
 }
 
 li{
@@ -97,8 +95,7 @@ li{
 	font-weight: 600;
 	font-size: 0.5rem;
 	text-align: center;
-	text-decoration: none;
-	overflow-wrap: anywhere;
+	overflow-wrap: anywhere; /* all */
 
 	@media (width >= 800px) {
 			font-size: 0.9rem;
@@ -124,7 +121,7 @@ footer{
 	margin-block: var(--space-lg);
 
 		>#back-to-top{
-		display: grid;
+		display: block;
 		align-items: center;
 		padding-block: var(--space-sm);
 		padding-inline: var(--space-lg);
@@ -132,7 +129,7 @@ footer{
 		border-radius: 50%;
 		font-family: var(--font-title);
 		font-size: var(--font-sm);
-		position: relative; /* it makes it on the very top so it makes the button work!! */
+		position: relative; /* it makes it on the very top so it makes the button work! */
 
 
 		&:hover{
@@ -224,7 +221,7 @@ footer{
 	display: block;
 	margin-block: var(--space-sm);
 	margin-inline-start: var(--space-sm);
-	position: relative; /* it makes it on the very top so it makes the button work!! */
+	position: relative;
 
 	@media (width >= 800px) {
 		margin-block: var(--space-md);

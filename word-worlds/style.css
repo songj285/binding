@@ -88,13 +88,12 @@ ol{
 	gap: 0.5rem;
 	margin-inline: var(--space-sm);
 	margin-block-start: 0; /* over common css */
-	align-items: start;
 }
 
 li{
 	display: grid;
 	place-items: center;
-	aspect-ratio: 5/3;
+	aspect-ratio: 5/3; /* to have the same size */
 	margin: 0;
 	padding-block: 0;
 	padding-inline: var(--space-sm);
@@ -110,7 +109,6 @@ li{
 	font-weight: 500;
 	font-size: 0.7rem;
 	text-align: center;
-	text-decoration: none;
 	overflow-wrap: anywhere;
 
 	@media (width >= 800px) {
@@ -137,7 +135,7 @@ footer{
 	margin-block: var(--space-lg);
 
 		>#back-to-top{
-		display: grid;
+		display: block;
 		align-items: center;
 		padding-block: var(--space-sm);
 		padding-inline: var(--space-lg);
