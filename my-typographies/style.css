@@ -1,6 +1,8 @@
 :root{
 
 	--color-point: rgb(249, 230, 167);
+	--color-red: tomato;
+	--color-sky: rgb(0, 179, 255);
 
 	--font-title: 'Oswald', sans-serif;
 }
@@ -236,8 +238,22 @@ footer{
 
 }
 
+.red-key{
+	font-family: var(--font-title);
+	font-weight: 600;
+	border-inline-start: solid var(--color-red);
+	padding-inline-start: var(--space-sm);
+}
+
+.sky-key{
+	font-family: var(--font-title);
+	font-weight: 600;
+	border-inline-start: solid var(--color-sky);
+	padding-inline-start: var(--space-sm);
+}
+
 .hot{
-	color: tomato;
+	color: var(--color-red);
 }
 
 .wind{
@@ -245,7 +261,7 @@ footer{
 }
 
 .sky-text{
-	color: aqua;
+	color: var(--color-sky);
 }
 
 .sky{

@@ -11,4 +11,6 @@ Demo/template for our [third projects](https://typography-interaction-2627.githu
 >
 > The goal of this project is to apply the skills you have now developed across *multiple* web pages—creating your first *website*. This “book” will include a homepage (its cover), navigation (table of contents), individual pages for each text (chapters), and your introduction (a colophon). It will house your texts and allow a reader to move between them all. The final website will be responsive for screen ~~and print~~ layouts across all its pages.
 
-My Binding project's biggest concept is that typography is not only text or code, but everything in the wrold. It can be living extensions of the human body, architectural space, and cultural dialogue, which we can all see in the whole world. I decided to use the globe image to represent that, and 
+Binding starts from one idea: typography is not only text and code, but everything we can read in the world. I chose three texts that stretch that definition. "My Typographies" from Paul Elliman finds letters in clouds, DNA, and radio signals, and "Word Worlds" places them in space and body. "Typography as Discourse" treats typography as a space for meaning. To carry this idea through the website, I used a png of the globe as a cover and also in pages, ovals as a repeating shape for navigation, headings, and quotes, and a field of stars behind as a background for every page, so that the reader moves through the texts the way one moves through a world made of letters.
+
+
