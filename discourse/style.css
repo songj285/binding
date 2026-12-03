@@ -100,7 +100,7 @@ li{
 	overflow-wrap: anywhere;
 
 	@media (width >= 800px) {
-			font-size: var(--font-sm);
+			font-size: 0.9rem;
 			font-weight: 600;
 		}
 	}
