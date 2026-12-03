@@ -164,7 +164,7 @@ figure {
 	text-align: center;
 	margin: var(--space-md);
 	line-height: 1.5rem;
-	opacity: 80%;
+	position: relative;
 
 	@media (width >= 800px) {
 		font-size: var(--font-sm);
