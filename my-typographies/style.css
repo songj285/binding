@@ -274,7 +274,7 @@ footer{
 	display: block;
 	margin-block: var(--space-sm);
 	margin-inline-start: var(--space-sm);
-	position: relative; 
+	position: relative;
 
 
 	@media (width >= 800px) {
