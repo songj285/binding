@@ -1,6 +1,5 @@
 /*base styles*/
 :root{
-	--base-type: 1rem;
 
 	--font-body:'Geist', 'Manrope', sans-serif;
 	--font-title: 'Michroma','Helvetica', sans-serif;
@@ -49,7 +48,7 @@ h1{
 	position: relative;
 
 	@media (width >= 800px) {
-		font-size: calc(var(--base-type)*5);
+		font-size: calc(var(--font-sm)*5);
 		text-align: start;
 	}
 }
