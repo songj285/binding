@@ -18,7 +18,9 @@ Demo/template for our [third projects](https://typography-interaction-2627.githu
 > I have mobile / 800px / 1280px as my responsive screens.
 
 # Svg pattern
-In HTML
+> In HTML
+
+'
 <svg class="sky" xmlns="http://www.w3.org/2000/svg">
 		<defs>
 			<pattern id="stars" viewbox="0,0,300,200" width="10%" height="10%">
@@ -39,13 +41,17 @@ In HTML
 		</defs>
 		<rect width="100%" height="100%" fill="url(#stars)" />
 		</svg>
+'
 
-In CSS
+> In CSS
+
+'
 .sky{
 	position: fixed;
 	inset: 0; /* makes all set 0 */
 	inline-size: 100%; /* whole */
 	block-size: 100%; /* whole */
 }
+'
 
 > Used svg as pattern by using circles as a pattern. cx and cy is the circle's x and y, with r representing the radius. The small circles represent the stars.
