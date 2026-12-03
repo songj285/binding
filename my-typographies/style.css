@@ -171,8 +171,7 @@ footer{
 
 	@media (width >= 800px) {
 		position: sticky;
-		inset-block-start: var(--space-md);
-		inset-inline-start: var(--space-md);
+		inset-block-start: var(--space-md); /* how much far from the top */
 
 		grid-column: 1; /* In the first row*/
 		grid-row: 1;
@@ -187,18 +186,6 @@ footer{
 		}
 	}
 
-}
-
-.active{
-	color: var(--color-point);
-}
-
-.number{
-	color: var(--color-point);
-	font-size: var(--font-lg);
-	text-align: center;
-	font-weight: 600;
-	font-family: var(--font-title);
 }
 
 .time{
