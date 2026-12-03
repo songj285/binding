@@ -14,8 +14,8 @@ Demo/template for our [third projects](https://typography-interaction-2627.githu
 # Why I chose this Design
 > Binding starts from one idea: typography is not only text and code, but everything we can read in the world. I chose three texts that stretch that definition. "My Typographies" from Paul Elliman finds letters in clouds, DNA, and radio signals, and "Word Worlds" places them in space and body. "Typography as Discourse" treats typography as a space for meaning. To carry this idea through the website, I used a png of the globe as a cover and also in pages, ovals as a repeating shape for navigation, headings, and quotes, and a field of stars behind as a background for every page, so that the reader moves through the texts the way one moves through a world made of letters.
 
-# Grid
-> Grid is used in nav, landing page, and for the first and second article.
+# Responsive Design
+> I have mobile / 800px / 1280px as my responsive screens.
 
 # Svg pattern
 > In HTML
@@ -40,8 +40,12 @@ Demo/template for our [third projects](https://typography-interaction-2627.githu
 		<rect width="100%" height="100%" fill="url(#stars)" />
 		</svg>
 
-		Used svg as pattern by using circles as a pattern. cx and cy is the circle's x and y, with r representing the radius. The small circles represent the stars.
+>In CSS
+.sky{
+	position: fixed;
+	inset: 0; /* makes all set 0 */
+	inline-size: 100%; /* whole */
+	block-size: 100%; /* whole */
+}
 
-# Nav
-
-#
+> Used svg as pattern by using circles as a pattern. cx and cy is the circle's x and y, with r representing the radius. The small circles represent the stars.
