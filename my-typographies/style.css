@@ -20,7 +20,7 @@ h2{
 	font-size: var(--font-lg);
 	margin-block-start: calc(var(--space-sm)*5);
 	margin-inline-start: var(--space-sm);
-	opacity: 90%;
+	opacity: 90%; /* white is too white */
 
 	@media (width >= 800px) {
 			font-size: calc(var(--font-sm)*5);
@@ -70,7 +70,7 @@ p{
 }
 
 ol{
-	grid-template-columns: repeat(3, minmax(0,1fr));   /* same 3 width oval with inline size 고정 */
+	grid-template-columns: repeat(3, minmax(0,1fr)); /* same 3 width oval with inline size fixed */
 	gap: 0.5rem;
 	margin-inline: var(--space-sm);
 	margin-block-start: 0; /* over common css */
@@ -129,7 +129,7 @@ footer{
 		border-radius: 50%;
 		font-family: var(--font-title);
 		font-size: var(--font-sm);
-		position: relative; /* it makes it on the very top so it makes the button work!! */
+		position: relative; /* it makes it on the very top so it makes the button work! */
 
 
 		&:hover{
@@ -227,7 +227,7 @@ footer{
 
 	}
 
-	>cite{
+	>cite{ /* author */
 		display: block;
 		margin-block-start: var(--space-sm);
 		text-align: center;
@@ -237,14 +237,14 @@ footer{
 
 }
 
-.red-key{
+.red-line{
 	font-family: var(--font-title);
 	font-weight: 600;
 	border-inline-start: solid var(--color-red);
 	padding-inline-start: var(--space-sm);
 }
 
-.sky-key{
+.sky-line{
 	font-family: var(--font-title);
 	font-weight: 600;
 	border-inline-start: solid var(--color-sky);
@@ -274,7 +274,7 @@ footer{
 	display: block;
 	margin-block: var(--space-sm);
 	margin-inline-start: var(--space-sm);
-	position: relative; /* it makes it on the very top so it makes the button work!! */
+	position: relative; 
 
 
 	@media (width >= 800px) {
