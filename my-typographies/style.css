@@ -255,21 +255,6 @@ footer{
 	block-size: 100%; /* whole */
 }
 
-.bq{
-	transform: rotate(-90deg);
-	color: var(--color-point);
-	font-weight: 600;
-	margin-block: calc(var(--font-sm)*11);
-
-		@media (width >= 800px) {
-			margin-block: 0;
-			font-size: var(--font-lg);
-			border-inline-start: 0.4rem solid;
-			padding-inline-start: var(--space-lg);
-		}
-
-}
-
 #back-home{
 	display: block;
 	margin-block: var(--space-sm);
