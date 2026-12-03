@@ -19,6 +19,7 @@ h2{
 	font-size: var(--font-md);
 	margin-block-start: calc(var(--space-sm)*5);
 	margin-inline-start: var(--space-sm);
+	opacity: 90%;
 
 	@media (width >= 800px) {
 			font-size: calc(var(--font-sm)*3);

@@ -45,6 +45,7 @@ h1{
 	font-size: var(--font-md);
 	padding-block: var(--space-md);
 	padding-inline: var(--space-md);
+	opacity: 90%;
 	position: relative;
 
 	@media (width >= 800px) {
@@ -74,7 +75,7 @@ li{
 	border: solid;
 	border-radius: 50%;
 	border-color: var(--color-font);
-	opacity: 80%; /* too white is bad...? */
+	opacity: 90%; /* too white is bad...? */
 	padding-block: var(--space-sm);
 	padding-inline: var(--space-md);
 	text-align: center;
